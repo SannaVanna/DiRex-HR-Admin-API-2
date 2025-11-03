@@ -1,0 +1,84 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="container1">
+    <aside class="sidebar">
+      <h2>DiRex HR</h2>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Employees</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="{{ url_for('routes.logout') }}">Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">  
+      <header>
+        <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="profile-img">
+                <span>&#128100;</span>
+            </div>
+            <h2>Welcome, {{ current_user.first_name }} {{ current_user.last_name}}</h2>
+        </div>    
+        <p>DiRex HR Admin, manage employees details</p>
+      </header>
+
+
+      <section class="cards">
+        <!--div class="card">
+          <h4>Total Employees</h4>
+          <p>{{ total_employees }}</p>
+        </div>
+        <div class="card">
+          <h4>Departments</h4>
+          <p>{{ total_departments }}</p>
+        </div-->
+        <a href="{{ url_for('routes.add_employee') }}">
+            <div class="small-card">
+                <p>Add Employees</p>
+            </div>
+        </a>    
+      </section>
+
+      <section class="recent">
+        <h3>Recent Employees</h3>
+        <table>
+          <tr>
+            <th>S/N</th>
+            <th>ID</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Position</th>
+            <th>Salary</th>
+            <th>Remark</th>
+            <th>Actions</th>
+          </tr>
+          {% for emp in employees %}
+          <tr>
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.employee_id }}</td>
+            <td>{{ emp.first_name }}</td>
+            <td>{{ emp.last_name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.department }}</td>
+            <td>{{ emp.position }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>{{ emp.remark }}</td>
+            <td>
+                <a href="{{ url_for('routes.update_employee', id=emp.id) }}" class="btn btn-sm btn-warning">Edit</a>
+                <form action="{{ url_for('routes.delete_employee', id=emp.id) }}" method="POST" style="display:inline;">
+                    <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </table>
+      </section>
+    </main>
+  </div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+{% endblock %}

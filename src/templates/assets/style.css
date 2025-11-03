@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f3f8;
+  color: #333;
+}
+
+.container1 {
+  display: flex;
+  min-height: 100vh;
+
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #6a11cb;
+  background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  color: #fff;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.sidebar ul li a:hover {
+  background-color: rgba(167, 12, 205, 0.2);
+}
+
+/* Main content */
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0 0 20px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  min-width: 80px;
+  margin-top: 0px;
+  margin-bottom: 20px;
+  margin-left: 0px;
+  background-color: #6a11cb;
+  background-image: linear-gradient(315deg, #6a11cb 0%, #104cb5 74%);
+  padding: 20px;
+  color: #f4f3f8;
+  text-decoration: none;  
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.small-card {
+  min-width: 80px;
+  margin-top: 0px;
+  margin-bottom: 20px;
+  margin-left: 850px;
+  background-color: #6a11cb;
+  background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+  padding: 20px;
+  color: #f4f3f8;
+  text-decoration: none;  
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Table */
+table {
+  width: 102%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background-color: #6a11cb;
+  color: white;
+}
+
+.text-centre{
+  background-image: url;
+}
+
+body { 
+    padding-bottom: 60px;
+}
+
+.profile-img {
+    width: 65px;
+    height: 65px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+span{
+    position: relative;
+    top: 10px;
+    left: 15px;
+    font-size: 26px;
+}
+
+.card a{
+  color: white;
+}

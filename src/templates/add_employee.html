@@ -1,0 +1,47 @@
+{% extends 'layout.html' %}
+{% block content %}
+<div class="d-flex justify-content-center mt-5">
+    <div class="card p-4 shadow" style="width: 600px;">
+        <h3 class="mb-4">Add Employee</h3>
+        <form action="{{ url_for('routes.add_employee') }}" method="POST" class="row g-3">
+            <div class="col-md-6">
+                <label>Employee Id</label>
+                <input type="text" name="employee_id" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>First Name</label>
+                <input type="text" name="first_name" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Last Name</label>
+                <input type="text" name="last_name" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Email</label>
+                <input type="email" name="email" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Position</label>
+                <input type="text" name="position" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Department</label>
+                <input type="text" name="department" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Salary</label>
+                <input type="text" name="salary" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label>Remark</label>
+                <input type="text" name="remark" class="form-control" required>
+            </div>
+            <div class="col-12">
+                <button type="submit" class="btn btn-success">Add Employee</button>
+                <a href="{{ url_for('routes.dashboard') }}" class="btn btn-secondary">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% endblock %}
