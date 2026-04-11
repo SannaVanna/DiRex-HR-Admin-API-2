@@ -114,10 +114,11 @@ def add_employee():
             db.session.add(employee)
             db.session.commit()
             flash("Employee added successfully!", "success")
-            return redirect(url_for('dashboard'))
+            return redirect(url_for('routes.dashboard'))
         except Exception as e:
             db.session.rollback()
-            flash("Error adding employee: " + str(e), "danger")
+            flash("Error adding employee please Try again later!")
+            print("Error:" + str(e))
             return redirect(url_for('routes.add_employee'))
     return render_template('add_employee.html')
     

@@ -1,6 +1,6 @@
 {% extends "layout.html" %}
 {% block content %}
-<div class="d-flex justify-content-center align-items-center" style="height: 80vh;">
+<div class="auth-page d-flex justify-content-center align-items-center" style="height: 80vh;">
     <div class="card p-4 shadow" style="width: 350px;">
         <h3 class="card-title text-center mb-3">Admin Login</h3>
         <form method="POST">
@@ -12,8 +12,10 @@
                 <label class="form-label">Password</label>
                 <input type="password" name="password" class="form-control" required>
             </div>
-            <button type="submit" class="btn btn-primary w-100">Login</button>
-            <a href="{{ url_for('routes.register')}}">Don't have an admin accoutnt</a>
+            <div class="flex-direction-column">
+                <button type="submit" class="btn btn-primary w-50 ml-50">Login</button>
+                <a href="{{ url_for('routes.register')}}">Don't have an admin account Register</a>
+            </div>    
         </form>
     </div>
 </div>
